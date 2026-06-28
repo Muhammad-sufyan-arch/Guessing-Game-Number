@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎲 Number Guessing Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  
+  <div class="card" id="card">
+    
+    <!-- ── GAME AREA ── -->
+    <div class="game-area" id="gameArea">
+      <span class="dice-icon">🎲</span>
+      <h1>Number Guessing Game</h1>
+      <p class="subtitle">Pick your number and let fate decide.</p>
+      
+      <div class="range-hint">
+        Between <span class="range-pill">1</span> and <span class="range-pill">100</span>
+      </div>
+      
+      <div class="attempts-badge">
+        Attempts: <span id="attemptsCount">0</span>
+      </div>
+      
+      <div class="input-wrap">
+        <input type="number" id="guessInput" placeholder="Enter 1 – 100" min="1" max="100" autocomplete="off" />
+      </div>
+      
+      <button class="btn-guess" id="guessBtn">Submit Guess</button>
+      
+      <div id="msg" role="status" aria-live="polite"></div>
+      
+      <div id="historyWrap" style="display:none;">
+        <p class="history-label">Your guesses</p>
+        <div class="history-pills" id="historyPills"></div>
+      </div>
+    </div>
+    
+    <!-- ── WIN SCREEN ── -->
+    <div class="win-screen" id="winScreen" aria-live="assertive">
+      <div class="win-emoji">🎉</div>
+      <h2 class="win-title">You cracked it!</h2>
+      <p class="win-subtitle">The number was <strong id="revealNumber" style="color:var(--accent)"></strong>.</p>
+      <div class="win-stat">
+        <div class="number" id="winAttempts"></div>
+        <div class="label" id="winLabel">Attempts</div>
+      </div>
+      <button class="btn-play-again" id="playAgainBtn">Play Again 🔄</button>
+    </div>
+    
+  </div>
+  <script src="scrpit.js"></script>
+
+</body>
+
+</html>
