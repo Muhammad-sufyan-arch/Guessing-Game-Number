@@ -26,7 +26,7 @@ The application relies on a premium, futuristic cyberpunk-inspired dark palette:
 ## 🚀 Live Demo
 
 Explore the application instantly on your browser via GitHub Pages:
-👉 **[Live Game Link](https://muhammad-sufyan-arch.github.io/Number-Guessing-Game/)** 
+👉 **[Live Game Link](https://muhammad-sufyan-arch.github.io/Guessing-Game-Number/)** 
 *(Note: Replace with your exact repository path URL once deployed).*
 
 ---
