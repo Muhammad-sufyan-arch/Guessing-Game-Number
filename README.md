@@ -1,6 +1,6 @@
 # 🎲 Number Guessing Game
 
-A beautifully polished, highly interactive web-based mini-game. It features a modern translucent dark glassmorphism interface built with pure semantic HTML5 and cutting-edge CSS3 custom properties.
+A beautifully polished, highly interactive web-based mini-game. It features a modern translucent dark  glassmorphism interface built with pure semantic HTML5 and cutting-edge CSS3 custom properties.
 
 ---
 
